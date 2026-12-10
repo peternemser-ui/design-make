@@ -1,0 +1,12 @@
+{
+  "name": "@dm/joinery",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@dm/core": "0.1.0"
+  }
+}

@@ -1,0 +1,300 @@
+@import 'tailwindcss';
+
+/*
+ * Design+Make — "the bench and the scribe line".
+ * Warm bench neutrals, precise hairlines, one accent: machinist layout-fluid
+ * blue (the coating scribed before a cut). Mono is reserved for measurements,
+ * prices and part ids — in a workshop tool, a mono digit means "dimension".
+ */
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-panel: var(--panel);
+  --color-well: var(--well);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-chart: var(--chart-fill);
+  --color-pass: var(--pass);
+  --color-warn: var(--warn);
+  --color-fail: var(--fail);
+  --font-sans:
+    'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: 'Cascadia Mono', ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace;
+}
+
+:root {
+  --paper: #f2f0eb;
+  --panel: #faf9f6;
+  --well: #eae7df;
+  --ink: #23211c;
+  --muted: #6b6557;
+  --line: #dcd7cc;
+  --line-strong: #b8b1a1;
+  --accent: #2b49c4;
+  --on-accent: #ffffff;
+  --chart-fill: #2b49c4;
+  --viewport: #edeae2;
+  --grid-minor: #dcd7cc;
+  --grid-major: #c2bbac;
+  --pass: #276b45;
+  --warn: #8f6212;
+  --fail: #b13a32;
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --paper: #1d1b17;
+  --panel: #25231e;
+  --well: #2c2a24;
+  --ink: #e9e5dc;
+  --muted: #a09a8d;
+  --line: #383530;
+  --line-strong: #4c4840;
+  --accent: #93a7ff;
+  --on-accent: #141829;
+  --chart-fill: #6e86e8;
+  --viewport: #171613;
+  --grid-minor: #302e28;
+  --grid-major: #3f3c34;
+  --pass: #63bd8c;
+  --warn: #d2a14e;
+  --fail: #e2796f;
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --paper: #1d1b17;
+    --panel: #25231e;
+    --well: #2c2a24;
+    --ink: #e9e5dc;
+    --muted: #a09a8d;
+    --line: #383530;
+    --line-strong: #4c4840;
+    --accent: #93a7ff;
+    --on-accent: #141829;
+    --chart-fill: #6e86e8;
+    --viewport: #171613;
+    --grid-minor: #302e28;
+    --grid-major: #3f3c34;
+    --pass: #63bd8c;
+    --warn: #d2a14e;
+    --fail: #e2796f;
+    color-scheme: dark;
+  }
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 25%, transparent);
+}
+
+input[type='range'],
+input[type='checkbox'],
+input[type='radio'] {
+  accent-color: var(--accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@layer components {
+  .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+
+  .mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 0.93em;
+  }
+
+  .field-label {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 4px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    background: var(--panel);
+    color: var(--ink);
+    font-size: 13px;
+    line-height: 1.3;
+    cursor: pointer;
+    transition: border-color 120ms ease, background-color 120ms ease;
+  }
+  .btn:hover {
+    border-color: var(--accent);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+  }
+  .btn:disabled:hover {
+    border-color: var(--line-strong);
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  .btn-primary:hover {
+    background: color-mix(in srgb, var(--accent) 88%, var(--ink));
+    border-color: color-mix(in srgb, var(--accent) 88%, var(--ink));
+  }
+
+  .btn-quiet {
+    border-color: transparent;
+    background: transparent;
+    color: var(--muted);
+  }
+  .btn-quiet:hover {
+    border-color: var(--line);
+    color: var(--ink);
+  }
+
+  .input {
+    width: 100%;
+    padding: 5px 8px;
+    border: 1px solid var(--line-strong);
+    border-radius: 6px;
+    background: var(--panel);
+    color: var(--ink);
+    font-size: 13px;
+  }
+  .input:focus-visible {
+    outline-offset: 0;
+  }
+
+  /* The active workflow station carries a scribed line. */
+  .station {
+    position: relative;
+    padding: 4px 2px;
+    color: var(--muted);
+    font-size: 13px;
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .station:hover {
+    color: var(--ink);
+  }
+  .station[aria-current='page'] {
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .station[aria-current='page']::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -13px;
+    height: 2px;
+    background: var(--accent);
+  }
+
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 1px 8px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 11.5px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+
+  .status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    flex: none;
+  }
+
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .data-table th {
+    text-align: left;
+    font-weight: 500;
+    font-size: 12px;
+    color: var(--muted);
+    padding: 6px 10px;
+    border-bottom: 1px solid var(--line-strong);
+  }
+  .data-table td {
+    padding: 6px 10px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: top;
+  }
+  .data-table .num {
+    text-align: right;
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  .link {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
+    text-underline-offset: 2px;
+  }
+  .link:hover {
+    text-decoration-color: var(--accent);
+  }
+
+  /* Fabrication drawings arrive as self-contained SVG strings. */
+  .drawing-frame svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+}

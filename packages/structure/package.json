@@ -1,0 +1,13 @@
+{
+  "name": "@dm/structure",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@dm/core": "0.1.0",
+    "@dm/geometry": "0.1.0"
+  }
+}

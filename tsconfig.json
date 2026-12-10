@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "noEmit": true,
+    "types": ["node"],
+    "paths": {
+      "@dm/core": ["./packages/core/src/index.ts"],
+      "@dm/geometry": ["./packages/geometry/src/index.ts"],
+      "@dm/catalog": ["./packages/catalog/src/index.ts"],
+      "@dm/joinery": ["./packages/joinery/src/index.ts"],
+      "@dm/structure": ["./packages/structure/src/index.ts"],
+      "@dm/optimize": ["./packages/optimize/src/index.ts"],
+      "@dm/wizard": ["./packages/wizard/src/index.ts"],
+      "@dm/export": ["./packages/export/src/index.ts"]
+    }
+  },
+  "include": ["packages/*/src/**/*", "packages/*/tests/**/*", "scripts/**/*"],
+  "exclude": ["node_modules", "packages/app"]
+}

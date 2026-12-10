@@ -1,0 +1,25 @@
+{
+  "name": "design-make",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Design+Make — design your own furniture in 3D, check that it will stand up, and turn it into the cheapest buildable order: cut lists, retailer shopping lists, fabrication RFQs, and a full assembly instruction kit.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "app:dev": "npm --workspace @dm/app run dev",
+    "app:build": "npm --workspace @dm/app run build",
+    "demo": "tsx scripts/demo.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.0",
+    "typescript": "~5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

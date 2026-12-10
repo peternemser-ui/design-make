@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 1,
+  "id": "bookcase",
+  "units": "mm",
+  "meta": {
+    "name": "Bookcase",
+    "archetype": "bookcase",
+    "description": "900 × 1800 × 300 mm bookcase in baltic birch plywood, built with housed dados."
+  },
+  "parts": [
+    {
+      "id": "side-left",
+      "name": "Left side",
+      "role": "side",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 1800,
+        "width": 300,
+        "thickness": 18,
+        "features": [
+          {
+            "kind": "dado",
+            "face": "bottom",
+            "alongU": false,
+            "at": 69,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "bottom",
+            "alongU": false,
+            "at": 413.4,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "bottom",
+            "alongU": false,
+            "at": 757.8,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "bottom",
+            "alongU": false,
+            "at": 1102.1999999999998,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "bottom",
+            "alongU": false,
+            "at": 1446.6,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "rabbet",
+            "edge": "u1",
+            "face": "bottom",
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "rabbet",
+            "edge": "v1",
+            "face": "bottom",
+            "width": 6,
+            "depth": 9
+          }
+        ],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": -432,
+          "y": 0,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 90
+        }
+      }
+    },
+    {
+      "id": "side-right",
+      "name": "Right side",
+      "role": "side",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 1800,
+        "width": 300,
+        "thickness": 18,
+        "features": [
+          {
+            "kind": "dado",
+            "face": "top",
+            "alongU": false,
+            "at": 69,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "top",
+            "alongU": false,
+            "at": 413.4,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "top",
+            "alongU": false,
+            "at": 757.8,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "top",
+            "alongU": false,
+            "at": 1102.1999999999998,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "dado",
+            "face": "top",
+            "alongU": false,
+            "at": 1446.6,
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "rabbet",
+            "edge": "u1",
+            "face": "top",
+            "width": 18,
+            "depth": 6
+          },
+          {
+            "kind": "rabbet",
+            "edge": "v1",
+            "face": "top",
+            "width": 6,
+            "depth": 9
+          }
+        ],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": 450,
+          "y": 0,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 90
+        }
+      }
+    },
+    {
+      "id": "bottom",
+      "name": "Bottom shelf",
+      "role": "shelf",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 876,
+        "width": 294,
+        "thickness": 18,
+        "features": [],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": -438,
+          "y": 60,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      }
+    },
+    {
+      "id": "shelf-1",
+      "name": "Shelf 1",
+      "role": "shelf",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 876,
+        "width": 294,
+        "thickness": 18,
+        "features": [],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": -438,
+          "y": 404.4,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      }
+    },
+    {
+      "id": "shelf-2",
+      "name": "Shelf 2",
+      "role": "shelf",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 876,
+        "width": 294,
+        "thickness": 18,
+        "features": [],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": -438,
+          "y": 748.8,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      }
+    },
+    {
+      "id": "shelf-3",
+      "name": "Shelf 3",
+      "role": "shelf",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 876,
+        "width": 294,
+        "thickness": 18,
+        "features": [],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": -438,
+          "y": 1093.1999999999998,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      }
+    },
+    {
+      "id": "shelf-4",
+      "name": "Shelf 4",
+      "role": "shelf",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 876,
+        "width": 294,
+        "thickness": 18,
+        "features": [],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": -438,
+          "y": 1437.6,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      }
+    },
+    {
+      "id": "top",
+      "name": "Top",
+      "role": "top",
+      "material": {
+        "class": "sheet-good",
+        "species": "baltic-birch-ply"
+      },
+      "finish": "polyurethane",
+      "solid": {
+        "kind": "panel",
+        "length": 876,
+        "width": 294,
+        "thickness": 18,
+        "features": [],
+        "grainMatters": true
+      },
+      "transform": {
+        "position": {
+          "x": -438,
+          "y": 1782,
+          "z": -150
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      }
+    },
+    {
+      "id": "back",
+      "name": "Back panel",
+      "role": "back",
+      "material": {
+        "class": "sheet-good",
+        "species": "sande-ply"
+      },
+      "solid": {
+        "kind": "panel",
+        "length": 1800,
+        "width": 882,
+        "thickness": 6,
+        "grainMatters": false
+      },
+      "transform": {
+        "position": {
+          "x": -441,
+          "y": 0,
+          "z": 144
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 90,
+          "rz": 90
+        }
+      }
+    }
+  ],
+  "joints": [
+    {
+      "id": "jt-bottom-left",
+      "kind": "dado",
+      "a": {
+        "partId": "side-left",
+        "face": "bottom"
+      },
+      "b": {
+        "partId": "bottom"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-bottom-right",
+      "kind": "dado",
+      "a": {
+        "partId": "side-right",
+        "face": "top"
+      },
+      "b": {
+        "partId": "bottom"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-1-left",
+      "kind": "dado",
+      "a": {
+        "partId": "side-left",
+        "face": "bottom"
+      },
+      "b": {
+        "partId": "shelf-1"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-1-right",
+      "kind": "dado",
+      "a": {
+        "partId": "side-right",
+        "face": "top"
+      },
+      "b": {
+        "partId": "shelf-1"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-2-left",
+      "kind": "dado",
+      "a": {
+        "partId": "side-left",
+        "face": "bottom"
+      },
+      "b": {
+        "partId": "shelf-2"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-2-right",
+      "kind": "dado",
+      "a": {
+        "partId": "side-right",
+        "face": "top"
+      },
+      "b": {
+        "partId": "shelf-2"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-3-left",
+      "kind": "dado",
+      "a": {
+        "partId": "side-left",
+        "face": "bottom"
+      },
+      "b": {
+        "partId": "shelf-3"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-3-right",
+      "kind": "dado",
+      "a": {
+        "partId": "side-right",
+        "face": "top"
+      },
+      "b": {
+        "partId": "shelf-3"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-4-left",
+      "kind": "dado",
+      "a": {
+        "partId": "side-left",
+        "face": "bottom"
+      },
+      "b": {
+        "partId": "shelf-4"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-shelf-4-right",
+      "kind": "dado",
+      "a": {
+        "partId": "side-right",
+        "face": "top"
+      },
+      "b": {
+        "partId": "shelf-4"
+      },
+      "note": "Glued into the housed dado"
+    },
+    {
+      "id": "jt-top-left",
+      "kind": "rabbet",
+      "a": {
+        "partId": "side-left",
+        "face": "bottom"
+      },
+      "b": {
+        "partId": "top"
+      },
+      "note": "Glued into the top rabbet"
+    },
+    {
+      "id": "jt-top-right",
+      "kind": "rabbet",
+      "a": {
+        "partId": "side-right",
+        "face": "top"
+      },
+      "b": {
+        "partId": "top"
+      },
+      "note": "Glued into the top rabbet"
+    },
+    {
+      "id": "jt-back-left",
+      "kind": "rabbet",
+      "a": {
+        "partId": "side-left",
+        "face": "bottom"
+      },
+      "b": {
+        "partId": "back"
+      },
+      "note": "Back sits in the rear rabbet, pinned every 150 mm"
+    },
+    {
+      "id": "jt-back-right",
+      "kind": "rabbet",
+      "a": {
+        "partId": "side-right",
+        "face": "top"
+      },
+      "b": {
+        "partId": "back"
+      },
+      "note": "Back sits in the rear rabbet, pinned every 150 mm"
+    },
+    {
+      "id": "jt-back-top",
+      "kind": "butt-screw",
+      "a": {
+        "partId": "top"
+      },
+      "b": {
+        "partId": "back"
+      },
+      "fastenerCount": 4,
+      "note": "Brads or 16 mm screws through the back into the top edge"
+    },
+    {
+      "id": "jt-back-bottom",
+      "kind": "butt-screw",
+      "a": {
+        "partId": "bottom"
+      },
+      "b": {
+        "partId": "back"
+      },
+      "fastenerCount": 4,
+      "note": "Brads or 16 mm screws through the back into the bottom edge"
+    }
+  ],
+  "groups": [
+    {
+      "id": "carcass",
+      "name": "Carcass",
+      "partIds": [
+        "side-left",
+        "side-right",
+        "bottom",
+        "top"
+      ]
+    },
+    {
+      "id": "shelves",
+      "name": "Shelves",
+      "partIds": [
+        "shelf-1",
+        "shelf-2",
+        "shelf-3",
+        "shelf-4"
+      ]
+    },
+    {
+      "id": "back-group",
+      "name": "Back",
+      "partIds": [
+        "back"
+      ]
+    }
+  ],
+  "loads": {
+    "shelfLoadKg": 25,
+    "tipPullKg": 10,
+    "wallAnchored": true
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "table-lamp",
+  "units": "mm",
+  "meta": {
+    "name": "Table lamp",
+    "archetype": "table-lamp",
+    "description": "Fits a 350 mm shade on a standard harp. Socket, harp, cord set and the mounting hardware are off-the-shelf lamp parts; the shade is bought, not built."
+  },
+  "parts": [
+    {
+      "id": "base",
+      "name": "Marble base block",
+      "role": "base",
+      "material": {
+        "class": "stone",
+        "species": "marble"
+      },
+      "finish": "stone-sealer",
+      "solid": {
+        "kind": "slab",
+        "length": 170,
+        "width": 170,
+        "thickness": 30,
+        "edgeProfile": "eased",
+        "features": [
+          {
+            "kind": "hole",
+            "face": "top",
+            "u": 85,
+            "v": 85,
+            "diameter": 10
+          },
+          {
+            "kind": "hole",
+            "face": "bottom",
+            "u": 85,
+            "v": 85,
+            "diameter": 22,
+            "depth": 8
+          },
+          {
+            "kind": "slot",
+            "face": "bottom",
+            "u": 127.5,
+            "v": 85,
+            "length": 85,
+            "width": 10,
+            "alongU": true,
+            "depth": 6
+          }
+        ]
+      },
+      "transform": {
+        "position": {
+          "x": -85,
+          "y": 0,
+          "z": -85
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      },
+      "custom": true
+    },
+    {
+      "id": "stem",
+      "name": "Turned red oak stem",
+      "role": "stem",
+      "material": {
+        "class": "solid-wood",
+        "species": "red-oak"
+      },
+      "finish": "danish-oil",
+      "solid": {
+        "kind": "turned",
+        "length": 520,
+        "profile": [
+          {
+            "y": 0,
+            "radius": 22
+          },
+          {
+            "y": 31.2,
+            "radius": 17.6
+          },
+          {
+            "y": 156,
+            "radius": 13.64
+          },
+          {
+            "y": 286,
+            "radius": 11.440000000000001
+          },
+          {
+            "y": 416,
+            "radius": 14.520000000000001
+          },
+          {
+            "y": 520,
+            "radius": 12.76
+          }
+        ],
+        "boreDiameter": 10
+      },
+      "transform": {
+        "position": {
+          "x": 0,
+          "y": 30,
+          "z": 0
+        },
+        "rotation": {
+          "rx": 0,
+          "ry": 0,
+          "rz": 0
+        }
+      }
+    }
+  ],
+  "joints": [
+    {
+      "id": "jt-stem-base",
+      "kind": "threaded-rod",
+      "a": {
+        "partId": "base",
+        "face": "top"
+      },
+      "b": {
+        "partId": "stem"
+      },
+      "fastenerCount": 1,
+      "note": "Epoxy a threaded lamp nipple into the stone; the stem threads on and the cord passes through it into the underside slot."
+    }
+  ],
+  "groups": [
+    {
+      "id": "base-group",
+      "name": "Base",
+      "partIds": [
+        "base"
+      ]
+    },
+    {
+      "id": "stem-group",
+      "name": "Stem",
+      "partIds": [
+        "stem"
+      ]
+    }
+  ],
+  "loads": {
+    "tipPullKg": 0.25
+  }
+}

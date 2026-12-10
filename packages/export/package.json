@@ -1,0 +1,16 @@
+{
+  "name": "@dm/export",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@dm/core": "0.1.0",
+    "@dm/geometry": "0.1.0",
+    "@dm/joinery": "0.1.0",
+    "@dm/optimize": "0.1.0",
+    "@dm/catalog": "0.1.0"
+  }
+}
